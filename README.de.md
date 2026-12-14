@@ -2,56 +2,35 @@
 
 # BocekStudio
 
-## Projektüberblick
+Bei der Erstellung von Lernvideos für ein türkisches Prüfungsvorbereitungsprojekt auf Instagram habe ich verschiedene Programme zum Schneiden von Videos, zur Bildverbesserung und zur Erstellung von Untertiteln verwendet.
 
-BocekStudio ist eine Windows-Desktopanwendung zur Vorbereitung von Lernvideos. Sie verbindet Schnitt, Bildverbesserung, Untertitelprüfung und Stapelexport in einem Ablauf.
+Ich wollte diese Aufgaben in einer Anwendung zusammenführen und meinen Arbeitsablauf vereinfachen. So entstand BocekStudio, eine Windows-Desktopanwendung zur Videobearbeitung, Bildverbesserung, automatischen Untertitelerstellung und Verarbeitung mehrerer Videos.
 
-## Projekthintergrund
+![BocekStudio-Warteschlange mit einem synthetischen Testclip](screenshots/studio.jpg)
 
-BocekStudio entstand mit dem Ziel, die Videoproduktion für mein Bildungsprojekt KPSS Böcek auf Instagram zu vereinfachen.
+*Screenshot aus v2.1.1 mit einem synthetischen Testclip. [Bildvergleich nebeneinander](screenshots/comparison.jpg)*
 
-Bei der regelmäßigen Erstellung von Lernvideos fallen wiederkehrende Aufgaben an, beispielsweise Videoschnitt, Verbesserung der Bildqualität, Erstellung von Untertiteln und Export in geeignete Formate.
-
-Statt mehrere separate Programme zu verwenden, wollte ich die benötigten Funktionen in einer einzigen Desktop-Anwendung zusammenführen.
-
-BocekStudio kombiniert Videoverarbeitung, optionale GPU-gestützte Bildverbesserung, automatische Untertitel und Stapelverarbeitung. Das Projekt zeigt, wie ich Technologie und KI-gestützte Entwicklungswerkzeuge zur Lösung konkreter Anforderungen meines eigenen Arbeitsablaufs einsetze.
-
-## Hauptfunktionen
-
-- Mehrere Clips in die Warteschlange aufnehmen, Schnittbereiche festlegen und kurze Ausschnitte oder Einzelbilder vergleichen.
-- Standard-Skalierung oder optionale GPU-gestützte Bildverbesserung mit Real-ESRGAN verwenden.
-- Untertitelentwürfe mit lokaler türkischer Spracherkennung erstellen, prüfen und als SRT oder ASS exportieren.
-- Bearbeitete Videos als MP4 exportieren und die Warteschlange stapelweise verarbeiten.
-
-## Screenshots
-
-Bildschirmaufnahmen aus v2.1.1 mit einem synthetischen Testclip.
-
-![Warteschlange mit synthetischem Testclip](screenshots/studio.jpg)
-
-[Direkter Bildvergleich mit synthetischem Testmuster](screenshots/comparison.jpg)
-
-## Typischer Ablauf
+## So funktioniert es
 
 1. Clips in die Warteschlange aufnehmen und Schnittbereich, Ausgabeformat und Bildverbesserung wählen.
-2. Ein Einzelbild oder einen kurzen Ausschnitt prüfen und bei Bedarf die erzeugten Untertitel durchsehen.
-3. Die Warteschlange verarbeiten und die exportierten Videos und Untertitel prüfen.
+2. Ein Einzelbild oder einen kurzen Ausschnitt ansehen, die erzeugten Untertitel prüfen und bei Bedarf anpassen.
+3. Die Warteschlange verarbeiten und die exportierten Videos und Untertiteldateien kontrollieren.
+
+## Funktionen
+
+- Mehrere Clips in eine Warteschlange aufnehmen, Schnittbereiche festlegen und Einzelbilder nebeneinander vergleichen.
+- Standard-Skalierung oder optionale GPU-gestützte Bildverbesserung mit Real-ESRGAN.
+- Untertitelentwürfe durch lokale türkische Spracherkennung; nach der Prüfung Export als SRT oder ASS.
+- Bearbeitete Videos als MP4 exportieren und die gesamte Warteschlange in einem Durchlauf verarbeiten.
 
 ## Technologien
 
-- C# und WinForms für die Windows-Desktopoberfläche.
-- JavaScript unter Node.js zur Koordination der Medienverarbeitung.
-- FFmpeg und FFprobe zur Medienanalyse, zum Schneiden, Skalieren, Rendern von Untertiteln und Kodieren.
-- Real-ESRGAN mit Vulkan für optionale GPU-gestützte Bildverbesserung. whisper.cpp für lokale Spracherkennung.
+**C# · WinForms · JavaScript (Node.js) · FFmpeg / FFprobe · Real-ESRGAN · whisper.cpp**
 
-## Architekturüberblick
+Die WinForms-Oberfläche verwaltet Warteschlange und Prüfansichten. Eine JavaScript-Schicht koordiniert Medienanalyse, Bildverbesserung, Untertitel und Export über diese Werkzeuge.
 
-Die WinForms-Oberfläche verwaltet die Warteschlange und die Prüfoberflächen. Eine JavaScript-Verarbeitungsschicht koordiniert mithilfe spezialisierter Werkzeuge die Medienanalyse, Bildverbesserung, Untertitel und den Export.
+## Mein Beitrag und Projektstatus
 
-## Meine Beiträge
+Ich habe die Anforderungen und Designentscheidungen festgelegt, bei der Entwicklung KI-gestützte Werkzeuge genutzt und die Anwendung getestet und verbessert. Zu meinem Beitrag gehörten Produktanforderungen, Designentscheidungen, Tests und die iterative Weiterentwicklung; bei der Umsetzung wurde OpenAI Codex eingesetzt.
 
-Meine Beiträge umfassen die Produktkonzeption, Anforderungsdefinition, Designentscheidungen, Abnahmetests und iterative Verbesserungen. Bei der Softwareimplementierung wurde OpenAI Codex eingesetzt.
-
-## Projektstatus
-
-Diese Portfolio-Dokumentation enthält Informationen zum Projekt und synthetische Beispiele. Quellcode und Installationspakete der Anwendung sind privat.
+Dieses Repository ist nur eine öffentliche Projektvorstellung. Quellcode und Installationspakete der Anwendung sind privat; hier steht nichts zum Herunterladen bereit.

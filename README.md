@@ -2,56 +2,35 @@
 
 # BocekStudio
 
-## Project Overview
+While creating educational videos for a Turkish exam preparation project on Instagram, I used several different tools for video trimming, quality enhancement and subtitle generation.
 
-BocekStudio is a Windows desktop application for preparing educational videos. It brings editing, enhancement, caption review and batch export into one workflow.
+I wanted to bring these tasks together in one application and simplify my video preparation workflow. BocekStudio is a Windows desktop application created for this purpose. It supports video editing, quality enhancement, automatic subtitle generation and batch processing.
 
-## Project Background
+![BocekStudio queue with a synthetic test clip](screenshots/studio.jpg)
 
-BocekStudio was created to simplify the video production workflow for KPSS Böcek, my educational content project on Instagram.
+*Screenshot from v2.1.1 with a synthetic test clip. [Side-by-side frame comparison](screenshots/comparison.jpg)*
 
-Preparing educational videos regularly involves repetitive tasks such as trimming, improving video quality, generating subtitles and exporting files in suitable formats.
-
-I wanted to bring these tasks together in a single desktop application instead of relying on several separate tools.
-
-BocekStudio combines video processing, optional GPU-assisted enhancement, automatic subtitle generation and batch processing. The project is an example of how I use technology and AI-assisted development tools to solve practical problems in my own workflow.
-
-## Main Features
-
-- Queue multiple clips, set trim ranges and preview a short segment or compare still frames.
-- Use standard scaling or optional GPU-assisted enhancement through Real-ESRGAN.
-- Generate draft subtitles with local Turkish speech recognition, review them and export SRT or ASS.
-- Export processed videos as MP4 and run the queue in batches.
-
-## Screenshots
-
-Application screenshots from v2.1.1 using a synthetic test clip.
-
-![Application queue with a synthetic clip](screenshots/studio.jpg)
-
-[Side-by-side frame preview with a synthetic test pattern](screenshots/comparison.jpg)
-
-## General Workflow
+## How it works
 
 1. Add clips to the queue and choose the trim range, output format and enhancement settings.
-2. Preview a frame or segment and review the generated captions where needed.
-3. Process the queue and inspect the exported video and captions.
+2. Preview a frame or a short segment, check the generated subtitles and adjust them if needed.
+3. Process the queue and check the exported videos and subtitle files.
 
-## Technology Stack
+## Features
 
-- C# and WinForms for the Windows desktop interface.
-- JavaScript on Node.js for media processing coordination.
-- FFmpeg and FFprobe for inspection, trimming, scaling, subtitle rendering and encoding.
-- Real-ESRGAN with Vulkan for optional GPU-assisted enhancement. whisper.cpp for local speech recognition.
+- Queue several clips, set trim ranges and compare frames side by side.
+- Standard scaling, or optional GPU-assisted enhancement with Real-ESRGAN.
+- Draft subtitles from local Turkish speech recognition, reviewed before export to SRT or ASS.
+- Export processed videos as MP4 and process the whole queue in one run.
 
-## High-Level Architecture
+## Technologies
 
-The WinForms interface manages the queue and review screens. A JavaScript processing layer coordinates media inspection, enhancement, captioning and export through the dedicated tools.
+**C# · WinForms · JavaScript (Node.js) · FFmpeg / FFprobe · Real-ESRGAN · whisper.cpp**
 
-## My Contributions
+The WinForms interface manages the queue and review screens. A JavaScript layer coordinates media inspection, enhancement, captioning and export through these tools.
 
-My contributions include product direction, requirements, design decisions, acceptance testing and iterative feedback. Software implementation was assisted by OpenAI Codex.
+## My contribution and project status
 
-## Project Status
+I defined the project requirements and design decisions, used AI-assisted development tools during implementation, and tested and improved the application. In this project I worked on the product requirements, design decisions, testing and iterative development; implementation was assisted by OpenAI Codex.
 
-This portfolio showcase includes documentation and synthetic demonstrations. The application source and installers are private.
+This repository is a public showcase only. The application source code and installers are private, so there is nothing to download here.

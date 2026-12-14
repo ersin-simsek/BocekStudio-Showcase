@@ -2,56 +2,35 @@
 
 # BocekStudio
 
-## Projeye genel bakış
+Instagram'da KPSS'ye yönelik eğitici videolar hazırlarken video kesme, görüntü kalitesini artırma ve altyazı oluşturma gibi işlemler için farklı araçlar kullanıyordum.
 
-BocekStudio, eğitici videolar hazırlamak için geliştirilmiş bir Windows masaüstü uygulamasıdır. Düzenleme, görüntü iyileştirme, altyazı inceleme ve toplu dışa aktarma adımlarını tek akışta bir araya getirir.
+Bu işlemleri tek bir uygulamada bir araya getirerek video hazırlama sürecimi kolaylaştırmak istedim. BocekStudio, bu ihtiyaçtan ortaya çıkan bir Windows masaüstü uygulamasıdır. Videoları düzenlemeyi, görüntü kalitesini iyileştirmeyi, otomatik altyazı hazırlamayı ve birden fazla videoyu sırayla işlemeyi sağlıyor.
 
-## Projenin çıkış noktası
+![Sentetik test klibiyle BocekStudio kuyruğu](screenshots/studio.jpg)
 
-BocekStudio, Instagram'da yürüttüğüm KPSS Böcek adlı eğitici içerik projesinin video hazırlama sürecini kolaylaştırmak amacıyla ortaya çıktı.
+*v2.1.1 sürümünden, sentetik bir test klibiyle alınmış ekran görüntüsü. [Yan yana kare karşılaştırması](screenshots/comparison.jpg)*
 
-Düzenli olarak eğitim videoları hazırlarken video kesme, görüntü kalitesini artırma, altyazı oluşturma ve uygun formatta dışa aktarma gibi tekrarlanan işlemlerle karşılaşıyordum.
-
-Bu işlemler için farklı programlar kullanmak yerine ihtiyaç duyduğum özellikleri tek bir masaüstü uygulamasında bir araya getirmek istedim.
-
-BocekStudio; video işleme, isteğe bağlı GPU destekli görüntü iyileştirme, otomatik altyazı oluşturma ve toplu video işleme özelliklerini bir araya getiriyor. Proje, kendi çalışma sürecimde karşılaştığım ihtiyaçlara teknoloji ve yapay zekâ destekli geliştirme araçlarıyla çözüm üretme yaklaşımımı yansıtıyor.
-
-## Başlıca özellikler
-
-- Birden fazla klibi sıraya alın, kesme aralıklarını ayarlayın, kısa bir bölümü önizleyin veya kareleri karşılaştırın.
-- Standart ölçekleme veya Real-ESRGAN ile isteğe bağlı GPU destekli görüntü iyileştirme kullanın.
-- Yerel Türkçe konuşma tanımayla taslak altyazı oluşturun, inceleyin ve SRT ya da ASS olarak dışa aktarın.
-- İşlenen videoları MP4 olarak dışa aktarın ve kuyruğu toplu çalıştırın.
-
-## Ekran görüntüleri
-
-Ekran görüntüleri v2.1.1 sürümünde sentetik bir test klibiyle çekildi.
-
-![Sentetik kliple uygulama kuyruğu](screenshots/studio.jpg)
-
-[Sentetik test deseniyle yan yana kare önizlemesi](screenshots/comparison.jpg)
-
-## Genel iş akışı
+## Nasıl çalışıyor?
 
 1. Klipleri sıraya alın ve kesme aralığını, çıktı biçimini ve görüntü iyileştirme ayarlarını seçin.
-2. Bir kareyi veya kısa bölümü önizleyin ve gerekiyorsa oluşturulan altyazıları gözden geçirin.
-3. Kuyruğu işleyin, dışa aktarılan videoyu ve altyazıları kontrol edin.
+2. Bir kareyi veya kısa bir bölümü önizleyin, oluşturulan altyazıları kontrol edin ve gerekirse düzeltin.
+3. Kuyruğu işleyin; dışa aktarılan videoları ve altyazı dosyalarını kontrol edin.
+
+## Özellikler
+
+- Birden fazla klibi sıraya alma, kesme aralıklarını ayarlama ve kareleri yan yana karşılaştırma.
+- Standart ölçekleme veya Real-ESRGAN ile isteğe bağlı GPU destekli görüntü iyileştirme.
+- Yerel Türkçe konuşma tanımayla hazırlanan taslak altyazılar; gözden geçirildikten sonra SRT veya ASS olarak dışa aktarma.
+- İşlenen videoları MP4 olarak dışa aktarma ve kuyruğun tamamını tek seferde işleme.
 
 ## Teknolojiler
 
-- Windows masaüstü arayüzü için C# ve WinForms.
-- Medya işleme adımlarını yönetmek için Node.js üzerinde JavaScript.
-- Medya inceleme, kesme, ölçekleme, altyazı oluşturma ve kodlama için FFmpeg ve FFprobe.
-- İsteğe bağlı GPU destekli görüntü iyileştirme için Vulkan ile Real-ESRGAN. Yerel konuşma tanıma için whisper.cpp.
+**C# · WinForms · JavaScript (Node.js) · FFmpeg / FFprobe · Real-ESRGAN · whisper.cpp**
 
-## Genel mimari
+WinForms arayüzü kuyruğu ve inceleme ekranlarını yönetir. JavaScript katmanı; medya inceleme, görüntü iyileştirme, altyazı ve dışa aktarma adımlarını bu araçlar üzerinden yürütür.
 
-WinForms arayüzü kuyruğu ve inceleme ekranlarını yönetir. JavaScript işleme katmanı, ilgili araçlarla medya inceleme, görüntü iyileştirme, altyazı ve dışa aktarma adımlarını yürütür.
+## Katkım ve projenin durumu
 
-## Katkılarım
+Projenin fikrini, ihtiyaçlarını ve tasarım kararlarını belirledim. Geliştirme sürecinde yapay zekâ destekli araçlardan yararlandım ve uygulamayı test ederek gerekli iyileştirmeleri yaptım. Bu projede ürün gereksinimleri, tasarım kararları, testler ve yinelemeli geliştirme üzerinde çalıştım; yazılımın geliştirilmesinde OpenAI Codex'ten yararlanıldı.
 
-Proje kapsamında ürün fikri, gereksinimlerin belirlenmesi, tasarım kararları, testler ve iyileştirme süreçlerini yönettim. Yazılımın geliştirilmesinde OpenAI Codex'ten yararlandım.
-
-## Proje durumu
-
-Bu portföy tanıtımı, dokümantasyon ve sentetik örnekler içerir. Uygulamanın kaynak kodu ve kurulum paketleri özeldir.
+Bu depo yalnızca herkese açık bir tanıtım sayfasıdır. Uygulamanın kaynak kodu ve kurulum paketleri özeldir; buradan indirilecek bir dosya yoktur.
