@@ -29,8 +29,16 @@ I wanted to bring these tasks together in one application and simplify my video 
 
 The WinForms interface manages the queue and review screens. A JavaScript layer coordinates media inspection, enhancement, captioning and export through these tools.
 
+```mermaid
+flowchart TD
+    A[WinForms] --> B[Node.js]
+    B --> C[FFprobe / FFmpeg]
+    B --> D[Real-ESRGAN]
+    B --> E[whisper.cpp]
+```
+
 ## My contribution and project status
 
-I defined the project requirements and design decisions, used AI-assisted development tools during implementation, and tested and improved the application. In this project I worked on the product requirements, design decisions, testing and iterative development; implementation was assisted by OpenAI Codex.
+I designed the workflow around my own video editing routine, tested the application and refined it with help from OpenAI Codex during development.
 
 This repository is a public showcase only. The application source code and installers are private, so there is nothing to download here.
