@@ -29,8 +29,16 @@ Bu işlemleri tek bir uygulamada bir araya getirerek video hazırlama sürecimi 
 
 WinForms arayüzü kuyruğu ve inceleme ekranlarını yönetir. JavaScript katmanı; medya inceleme, görüntü iyileştirme, altyazı ve dışa aktarma adımlarını bu araçlar üzerinden yürütür.
 
+```mermaid
+flowchart TD
+    A[WinForms] --> B[Node.js]
+    B --> C[FFprobe / FFmpeg]
+    B --> D[Real-ESRGAN]
+    B --> E[whisper.cpp]
+```
+
 ## Katkım ve projenin durumu
 
-Projenin fikrini, ihtiyaçlarını ve tasarım kararlarını belirledim. Geliştirme sürecinde yapay zekâ destekli araçlardan yararlandım ve uygulamayı test ederek gerekli iyileştirmeleri yaptım. Bu projede ürün gereksinimleri, tasarım kararları, testler ve yinelemeli geliştirme üzerinde çalıştım; yazılımın geliştirilmesinde OpenAI Codex'ten yararlanıldı.
+Video hazırlarken izlediğim adımları tek bir uygulamada topladım. Geliştirme sırasında OpenAI Codex’ten destek aldım ve uygulamayı test ederek iyileştirdim.
 
 Bu depo yalnızca herkese açık bir tanıtım sayfasıdır. Uygulamanın kaynak kodu ve kurulum paketleri özeldir; buradan indirilecek bir dosya yoktur.

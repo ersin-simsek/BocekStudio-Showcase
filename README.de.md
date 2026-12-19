@@ -29,8 +29,16 @@ Ich wollte diese Aufgaben in einer Anwendung zusammenführen und meinen Arbeitsa
 
 Die WinForms-Oberfläche verwaltet Warteschlange und Prüfansichten. Eine JavaScript-Schicht koordiniert Medienanalyse, Bildverbesserung, Untertitel und Export über diese Werkzeuge.
 
+```mermaid
+flowchart TD
+    A[WinForms] --> B[Node.js]
+    B --> C[FFprobe / FFmpeg]
+    B --> D[Real-ESRGAN]
+    B --> E[whisper.cpp]
+```
+
 ## Mein Beitrag und Projektstatus
 
-Ich habe die Anforderungen und Designentscheidungen festgelegt, bei der Entwicklung KI-gestützte Werkzeuge genutzt und die Anwendung getestet und verbessert. Zu meinem Beitrag gehörten Produktanforderungen, Designentscheidungen, Tests und die iterative Weiterentwicklung; bei der Umsetzung wurde OpenAI Codex eingesetzt.
+Ich habe den Ablauf an meine eigene Videobearbeitung angepasst und die Anwendung getestet und verbessert. Bei der Entwicklung hat mich OpenAI Codex unterstützt.
 
 Dieses Repository ist nur eine öffentliche Projektvorstellung. Quellcode und Installationspakete der Anwendung sind privat; hier steht nichts zum Herunterladen bereit.
